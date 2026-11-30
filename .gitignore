@@ -1,0 +1,40 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+
+# Android Studio
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml/
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android release output
+**/release/*.apk
+**/release/output-metadata.json
+*.aab
+*.apk
+
+# Arduino / PlatformIO
+.pio/
+.vscode/
+*.hex
+*.elf
+*.bin
+*.uf2
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
