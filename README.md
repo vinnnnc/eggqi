@@ -140,12 +140,6 @@ Inspect before calibrating:
 - The repository does not include a circuit schematic, calibration dataset, or measured hardware test results.
 - This repository does not include calibrated physical-test data or a formally validated egg classification model.
 
-## Usage and Copyright
+## Project Context
 
-Copyright (c) 2026. All rights reserved.
-
-EggQI was developed as a commissioned project. This repository is published for portfolio and demonstration purposes only. Source code, images, documentation, and other materials may not be copied, reused, modified, distributed, or deployed commercially without written permission from the copyright owner.
-
-## Contact
-
-For permission or project inquiries, contact the repository owner.
+EggQI was developed as a commissioned project and is shared here as a portfolio example.
