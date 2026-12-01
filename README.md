@@ -52,10 +52,10 @@ The implementation uses:
 - ESP32-CAM with OV2640 camera
 - Micro SD card
 - 16 x 2 I2C LCD (`0x27`)
-- 8 x 8 LED matrix driven through `LedControl` (verify whether the installed controller module is MAX7219)
+- 8 x 8 LED matrix driven through `LedControl` (MAX7219)
 - Analog joystick with push-button switch
 - RGB LED
-- DS1302 real-time clock (timestamp support is present, but the Arduino firmware does not call `initTime()` during setup)
+- DS1302 real-time clock
 
 Before assembling or connecting power, use [docs/hardware.md](docs/hardware.md) and verify every connection against the board and modules you have.
 
